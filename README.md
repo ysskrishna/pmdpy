@@ -1,6 +1,8 @@
 # Portable Markdown for Python
 
 [![CI](https://github.com/ysskrishna/pmdpy/actions/workflows/ci.yml/badge.svg)](https://github.com/ysskrishna/pmdpy/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/pmdpy)](https://pypi.org/project/pmdpy/)
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/pmdpy?period=total&units=INTERNATIONAL_SYSTEM&left_color=GREY&right_color=BLUE&left_text=downloads)](https://pepy.tech/projects/pmdpy)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/ysskrishna/pmdpy/blob/main/LICENSE)
 [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 
@@ -74,6 +76,7 @@ CI runs that command on Python 3.9, 3.10, 3.11, 3.12, 3.13 and 3.14. Warnings ar
 ## Project links
 
 - [Source code](https://github.com/ysskrishna/pmdpy)
+- [PyPI package](https://pypi.org/project/pmdpy/)
 - [Issue tracker](https://github.com/ysskrishna/pmdpy/issues)
 - [Changelog](CHANGELOG.md)
 
