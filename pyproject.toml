@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pmdpy"
-version = "1.0.0"
+version = "1.0.1"
 description = "Portable Markdown (PMD 0.1) for Python: parse, check, recalc formulas and write .pmd files. Pure Python, no dependencies."
 readme = "README.md"
 license = "MIT"

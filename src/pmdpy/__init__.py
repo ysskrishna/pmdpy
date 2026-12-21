@@ -19,7 +19,7 @@ __all__ = [
     "Asset", "Document", "Issue", "ParseError", "parse", "check", "recalc", "to_dict",
     "SUPPORTED_VERSIONS",
 ]
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 SUPPORTED_VERSIONS = {(0, 1), (0, 2)}
 SECTION_ORDER = ["meta", "body", "style", "asset", "layout", "form", "comments", "signature"]
