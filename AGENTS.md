@@ -54,7 +54,7 @@ Keep `__version__` in `src/pmdpy/__init__.py` equal to `project.version` in
 
 ## Releases
 
-The package version in `pyproject.toml` is 1.0.0. Put user-visible changes in
+Keep the package version in `pyproject.toml` current. Put user-visible changes in
 `CHANGELOG.md`: unfinished work under `## [Unreleased]`, and a shipped version
 under `## [X.Y.Z] - YYYY-MM-DD`. Do not use a 0.x version.
 
