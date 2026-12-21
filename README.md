@@ -23,12 +23,10 @@ Tested against every sample in the official spec repo (5 valid, 23 invalid, vend
 
 ## Installation
 
-Python 3.9 or newer. Install from a checkout:
+Python 3.9 or newer.
 
 ```bash
-git clone https://github.com/ysskrishna/pmdpy
-cd pmdpy
-pip install .
+pip install pmdpy
 ```
 
 ## Usage
@@ -54,7 +52,12 @@ open("q4.pmd", "w", encoding="utf-8").write(doc.dumps())
 
 ## Development
 
+From a checkout:
+
 ```bash
+git clone https://github.com/ysskrishna/pmdpy
+cd pmdpy
+pip install .
 python -m pip install pytest
 PYTHONPATH=src python -W error -m pytest -q
 ```

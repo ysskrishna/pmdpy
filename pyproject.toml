@@ -13,9 +13,16 @@ authors = [{ name = "Y. Siva Sai Krishna" }]
 keywords = ["pmd", "portable-markdown", "unofficial", "markdown", "pdf", "document-format", "invoice", "validator"]
 classifiers = [
   "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
   "Operating System :: OS Independent",
   "Topic :: Text Processing :: Markup :: Markdown",
   "Development Status :: 3 - Alpha",
+  "Typing :: Typed",
 ]
 
 [project.urls]
