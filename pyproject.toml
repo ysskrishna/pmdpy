@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pmdpy"
+version = "1.0.0"
+description = "Portable Markdown (PMD 0.1) for Python: parse, check, recalc formulas and write .pmd files. Pure Python, no dependencies."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Y. Siva Sai Krishna" }]
+keywords = ["pmd", "portable-markdown", "unofficial", "markdown", "pdf", "document-format", "invoice", "validator"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Text Processing :: Markup :: Markdown",
+  "Development Status :: 3 - Alpha",
+]
+
+[project.urls]
+Homepage = "https://github.com/ysskrishna/pmdpy"
+Issues = "https://github.com/ysskrishna/pmdpy/issues"
+Specification = "https://github.com/portable-markdown/spec"
+
+[project.scripts]
+pmdpy = "pmdpy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+filterwarnings = ["error"]
